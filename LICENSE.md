@@ -1,4 +1,4 @@
-# 
+# Avancé DaVinci Resolve pour PC extensions est le meilleur DaVinci Resolve pour PC extensions avec animation de titres et compression. Sécurisé, fiable et optimisé pour des
 
 
 
